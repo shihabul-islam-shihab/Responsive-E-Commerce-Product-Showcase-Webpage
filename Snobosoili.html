@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>NoboShoili</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f6fb;
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4b2aad, #7b3fe4);
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    header img {
+      width: 90px;
+      margin-bottom: 10px;
+    }
+
+    header h1 {
+      margin: 5px 0;
+      font-size: 32px;
+    }
+
+    .container {
+      padding: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #4b2aad;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .product {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      padding: 15px;
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .product h3 {
+      margin: 12px 0 5px;
+    }
+
+    .product p {
+      margin: 5px 0;
+      font-weight: bold;
+      color: #e63946;
+    }
+
+    button {
+      background: #ff6f61;
+      color: #fff;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    .cart {
+      margin-top: 40px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.07);
+      text-align: center;
+    }
+
+    .cart h2 {
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.jpg" alt="NoboShoili Logo">
+  <h1>নবশৈলী</h1>
+  <p>সততা, বিশ্বাস এবং ভরসা- এই আমাদের পুঁজি।</p>
+</header>
+
+<div class="container">
+  <h2>আমাদের প্রোডাক্ট</h2>
+
+  <div class="products">
+
+    <div class="product">
+      <img src="panjabi.jpg" alt="">
+      <h3>হাতের কাজের পাঞ্জাবি</h3>
+      <p>৳1500</p>
+      <button onclick="addToCart(1500)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="chador.jpg" alt="">
+      <h3>কটন শাল</h3>
+      <p>৳1200</p>
+      <button onclick="addToCart(1200)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="3pc.jpg" alt="">
+      <h3>লেডিস কুর্তি</h3>
+      <p>৳1800</p>
+      <button onclick="addToCart(1800)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="hijab.jpg" alt="">
+      <h3>Hijab</h3>
+      <p>৳500</p>
+      <button onclick="addToCart(2500)">Add to Cart</button>
+    </div>
+    
+    <div class="product">
+  <img src="a.jpg" alt="প্রোডাক্টের নাম">
+  <h3>প্রোডাক্টের নাম</h3>
+  <p>৳দাম</p>
+  <button class="btn-add" onclick="addToCart('প্রোডাক্টের নাম', দাম_সংখ্যায়)">Add to Cart</button>
+  </div>
+  
+<div class="product">
+  <img src="b.jpg" alt="প্রোডাক্টের নাম">
+  <h3>প্রোডাক্টের নাম</h3>
+  <p>৳দাম</p>
+  <button class="btn-add" onclick="addToCart('প্রোডাক্টের নাম', দাম_সংখ্যায়)">Add to Cart</button>
+  </div>
+<div class="product">
+  <img src="c.jpg" alt="প্রোডাক্টের নাম">
+  <h3>প্রোডাক্টের নাম</h3>
+  <p>৳দাম</p>
+  <button class="btn-add" onclick="addToCart('প্রোডাক্টের নাম', দাম_সংখ্যায়)">Add to Cart</button>
+  </div>
+<div class="product">
+  <img src="d.jpg" alt="প্রোডাক্টের নাম">
+  <h3>প্রোডাক্টের নাম</h3>
+  <p>৳দাম</p>
+  <button class="btn-add" onclick="addToCart('প্রোডাক্টের নাম', দাম_সংখ্যায়)">Add to Cart</button>
+  </div>
+
+
+<div class="product">
+  <img src="e.jpg" alt="প্রোডাক্টের নাম">
+  <h3>প্রোডাক্টের নাম</h3>
+  <p>৳দাম</p>
+  <button class="btn-add" onclick="addToCart('প্রোডাক্টের নাম', দাম_সংখ্যায়)">Add to Cart</button>
+  </div>
+
+
+<div class="product">
+  <img src="f.jpg" alt="প্রোডাক্টের নাম">
+  <h3>প্রোডাক্টের নাম</h3>
+  <p>৳দাম</p>
+  <button class="btn-add" onclick="addToCart('প্রোডাক্টের নাম', দাম_সংখ্যায়)">Add to Cart</button>
+  </div>
+
+
+<div class="product">
+  <img src="g.jpg" alt="প্রোডাক্টের নাম">
+  <h3>প্রোডাক্টের নাম</h3>
+  <p>৳দাম</p>
+  <button class="btn-add" onclick="addToCart('প্রোডাক্টের নাম', দাম_সংখ্যায়)">Add to Cart</button>
+  </div>
+
+
+<div class="product">
+  <img src="h.jpg" alt="প্রোডাক্টের নাম">
+  <h3>প্রোডাক্টের নাম</h3>
+  <p>৳দাম</p>
+  <button class="btn-add" onclick="addToCart('প্রোডাক্টের নাম', দাম_সংখ্যায়)">Add to Cart</button>
+  </div>
+
+
+<div class="product">
+  <img src="i.jpg" alt="প্রোডাক্টের নাম">
+  <h3>প্রোডাক্টের নাম</h3>
+  <p>৳দাম</p>
+  <button class="btn-add" onclick="addToCart('প্রোডাক্টের নাম', দাম_সংখ্যায়)">Add to Cart</button>
+  </div>
+
+
+<div class="product">
+  <img src="j.jpg" alt="প্রোডাক্টের নাম">
+  <h3>প্রোডাক্টের নাম</h3>
+  <p>৳দাম</p>
+  <button class="btn-add" onclick="addToCart('প্রোডাক্টের নাম', দাম_সংখ্যায়)">Add to Cart</button>
+  </div>
+
+
+
+
+  </div>
+
+  <div class="cart">
+    <h2>Cart</h2>
+    <p>Total: ৳ <span id="total">0</span></p>
+    <button onclick="orderNow()">WhatsApp এ Order করুন</button>
+  </div>
+</div>
+
+<script>
+  let total = 0;
+
+  function addToCart(price) {
+    total += price;
+    document.getElementById("total").innerText = total;
+  }
+
+  function orderNow() {
+    let msg = "আমি অর্ডার করতে চাই। মোট দাম: ৳" + total;
+    let url = "https://wa.me/8801855458949?text=" + encodeURIComponent(msg);
+    window.open(url, "_blank");
+  }
+</script>
+
+</body>
+</html>
